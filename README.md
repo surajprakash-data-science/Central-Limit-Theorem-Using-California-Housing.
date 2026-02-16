@@ -1,4 +1,4 @@
-# Day 4: Standard Deviation vs Standard Error (CLT Simulation)
+# Day 4: CLT Simulation: Standard Deviation vs Standard Error
 
 ## 📌 Project Overview
 
